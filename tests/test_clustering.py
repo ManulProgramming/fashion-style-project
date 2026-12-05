@@ -1,4 +1,3 @@
-import numpy as np
 from sklearn.decomposition import PCA
 
 from fashion_style import clustering as C
